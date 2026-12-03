@@ -33,16 +33,16 @@ A tabela abaixo resume o inventário de massa dos dois regimes orbitais estudado
 
 | Subsistema / Componente | Caso A (Dawn-Dusk 06:00) | Caso B (Noon-Midnight 12:00) |
 | :--- | :---: | :---: |
-| **Carga Útil de TI (Servidores / TPUs)** | $10{,}00\text{ t}$ | $10{,}00\text{ t}$ |
-| **Arranjo Fotovoltaico (GaAs Tripla Junção)** | $14{,}00\text{ t}$ ($1{,}36\text{ MW}$) | $17{,}88\text{ t}$ ($1{,}74\text{ MW}$) |
+| **Carga Útil de TI (Servidores / TPUs)** | $6{,}00\text{ t}$ | $6{,}00\text{ t}$ |
+| **Arranjo Fotovoltaico (GaAs Tripla Junção)** | $13{,}99\text{ t}$ ($1{,}36\text{ MW}$) | $17{,}88\text{ t}$ ($1{,}74\text{ MW}$) |
 | **Baterias Li-ion (NMC, 165 Wh/kg, DoD 35%)** | $5{,}69\text{ t}$ ($939\text{ kWh}$) | $10{,}69\text{ t}$ ($1.764\text{ kWh}$) |
-| **Controle Térmico (Radiadores grafite/APG)** | $6{,}36\text{ t}$ ($3.030\text{ m}^2$) | $6{,}36\text{ t}$ ($3.030\text{ m}^2$) |
-| **ADCS (Rodas de reação p/ gravidade gradiente)** | $2{,}75\text{ t}$ ($51{,}2\text{ Nm}$) | $5{,}50\text{ t}$ ($102{,}5\text{ Nm}$) |
-| **Estrutura Primária e Mecanismos (15%)** | $5{,}82\text{ t}$ | $7{,}56\text{ t}$ |
-| **Propulsão e Manutenção Orbital (Krípton)** | $0{,}76\text{ t}$ ($636\text{ kg}$ prop.) | $0{,}97\text{ t}$ ($812\text{ kg}$ prop.) |
-| **TT&C e Aviônica de Missão** | $1{,}20\text{ t}$ | $1{,}20\text{ t}$ |
-| **Margem de Contingência de Projeto (20%)** | $9{,}17\text{ t}$ | $11{,}34\text{ t}$ |
+| **Controle Térmico (Radiadores grafite/APG)** | $9{,}17\text{ t}$ ($1.528\text{ m}^2$) | $9{,}30\text{ t}$ ($1.550\text{ m}^2$) |
+| **ADCS (Rodas de reação p/ gravidade gradiente)** | $2{,}75\text{ t}$ ($51{,}0\text{ Nm}$) | $5{,}50\text{ t}$ ($102{,}0\text{ Nm}$) |
+| **Estrutura Primária e Mecanismos (15%)** | $5{,}23\text{ t}$ | $6{,}58\text{ t}$ |
+| **TT&C, Aviônica e Hardware Auxiliar ($M_{\mathrm{hw}}$)** | $0{,}30\text{ t}$ | $0{,}30\text{ t}$ |
+| **Margem de Contingência de Projeto (20%)** | $8{,}63\text{ t}$ | $11{,}25\text{ t}$ |
 | **Massa Seca Total ($M_{\mathrm{dry}}$)** | **$51{,}75\text{ t}$** | **$67{,}50\text{ t}$** |
+| **Propelente de Manutenção Orbital (Krípton)** | $0{,}64\text{ t}$ ($636\text{ kg}$) | $0{,}81\text{ t}$ ($812\text{ kg}$) |
 | **Massa de Lançamento ($M_{\mathrm{launch}}$)** | **$52{,}39\text{ t}$** | **$68{,}32\text{ t}$** |
 
 ---
